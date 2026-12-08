@@ -141,7 +141,7 @@ Ask your agent: "Save every ZenMaid contact, recurring service, past appointment
 
 #### How do I import my customers and recurring schedule into ZenMaid from Jobber or a spreadsheet?
 
-Partly. ZenMaid has no self-serve import; its team imports a file for you in 2 to 4 business days. With Cotlet, your agent can add the customers and recurring services one by one in ZenMaid from your spreadsheet. Nothing is created until you say yes.
+Yes. ZenMaid has no self-serve import; its team imports a file for you in 2 to 4 business days. With Cotlet, your agent adds the customers and recurring services from Jobber or your spreadsheet in ZenMaid. Nothing is created until you say yes. After that it does the whole list on its own.
 
 Ask your agent: "Take the customers in this spreadsheet and add each one to ZenMaid with their address and recurring service. Show me the first five before you start."
 
@@ -225,7 +225,7 @@ Ask your agent: "Read today's new lead emails and add each person to ZenMaid as 
 
 #### How do I get ZenMaid, Zapier and Quo (OpenPhone) to send appointment reminders?
 
-Partly. ZenMaid can send up to two text and two email reminders per appointment on its own. With Cotlet, your agent lists tomorrow's ZenMaid appointments and drafts each reminder for Quo or your own phone line. Cotlet does not send texts itself, and nothing goes out until you say yes.
+Yes. ZenMaid can send up to two text and two email reminders on its own. With Cotlet, an automation in the cloud reads tomorrow's ZenMaid appointments every day and texts each client from Quo, signed in in the same Cloud Browser. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "List tomorrow's ZenMaid appointments with client phone and time, and write a reminder text for each that I can send from Quo."
 
@@ -233,7 +233,7 @@ As an API endpoint: Yes. Save tomorrow's appointment list as an endpoint in Cotl
 
 #### How do I automate Google review requests after each ZenMaid clean?
 
-Partly. ZenMaid's service rating can invite happy clients to Google and Yelp on its own. With Cotlet, your agent lists the cleans finished today without a rating and drafts a review request for each. Nothing is sent until you say yes.
+Yes. ZenMaid's service rating can invite happy clients to Google and Yelp on its own. With Cotlet, an automation in the cloud checks every day for cleans finished without a rating and sends each a review request. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "List today's finished ZenMaid cleans with no service rating and draft a short Google review request for each client."
 
@@ -251,7 +251,7 @@ As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it eve
 
 #### Can AI plan the daily routes for my teams from ZenMaid appointments?
 
-Partly. ZenMaid's Daily Route map shows the day's stops with no optimisation. With Cotlet, your agent reads each team's appointments and addresses and proposes an order of stops with drive times. Moving appointments in ZenMaid waits until you say yes.
+Yes. ZenMaid's Daily Route map shows the day's stops with no optimisation. With Cotlet, your agent reads each team's appointments and addresses, works out an order of stops with drive times and moves the appointments in ZenMaid. Nothing is moved until you say yes to the plan once. After that it runs on its own.
 
 Ask your agent: "Read tomorrow's ZenMaid appointments per team and propose the shortest order of stops for each team with estimated drive times."
 
@@ -263,7 +263,7 @@ Ask your agent: "Find every ZenMaid recurring service for the Oak Street buildin
 
 #### How do I sync ZenMaid with Google Calendar so my clients can see their next recurring cleans?
 
-Partly. ZenMaid has no two-way calendar sync. With Cotlet, your agent reads upcoming cleans in ZenMaid and adds or updates the events in your Google Calendar, signed in in the same Cloud Browser. Nothing is added until you say yes.
+Yes. ZenMaid has no two-way calendar sync. With Cotlet, an automation in the cloud reads upcoming cleans in ZenMaid every hour and adds or updates the events in your Google Calendar, signed in in the same Cloud Browser. Nothing is added until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Add next month's ZenMaid cleans to my Google Calendar, one event per appointment with client name and address."
 
